@@ -18,3 +18,16 @@ build/
 
 .vscode/
 coverage/
+
+# python cache
+__pycache__/
+*.pyc
+.pytest_cache/# python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# python cache
+__pycache__/
+*.pyc
+.pytest_cache/
